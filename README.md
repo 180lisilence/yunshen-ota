@@ -90,3 +90,4 @@ http://206.187.214.190:8000/updater/manifest.json
 | 40 | 1.0.38 | 119259 | [apk/yunshen-1.0.38-vc40.apk](apk/yunshen-1.0.38-vc40.apk) |
 | 41 | 1.0.39 | 119259 | [apk/yunshen-1.0.39-vc41.apk](apk/yunshen-1.0.39-vc41.apk) |
 | 42 | 1.0.40 | 119259 | [apk/yunshen-1.0.40-vc42.apk](apk/yunshen-1.0.40-vc42.apk) |
+| 43 | 1.0.41 | 123355 | [apk/yunshen-1.0.41-vc43.apk](apk/yunshen-1.0.41-vc43.apk) |
