@@ -70,3 +70,8 @@ http://206.187.214.190:8000/updater/manifest.json
 | 20 | 1.0.18 | 74203 | [apk/yunshen-1.0.18-vc20.apk](apk/yunshen-1.0.18-vc20.apk) |
 | 21 | 1.0.19 | 74203 | [apk/yunshen-1.0.19-vc21.apk](apk/yunshen-1.0.19-vc21.apk) |
 | 22 | 1.0.20 | 74203 | [apk/yunshen-1.0.20-vc22.apk](apk/yunshen-1.0.20-vc22.apk) |
+| 23 | 1.0.21 | 74203 | [apk/yunshen-1.0.21-vc23.apk](apk/yunshen-1.0.21-vc23.apk) |
+| 24 | 1.0.22 | 74203 | [apk/yunshen-1.0.22-vc24.apk](apk/yunshen-1.0.22-vc24.apk) |
+| 25 | 1.0.23 | 74203 | [apk/yunshen-1.0.23-vc25.apk](apk/yunshen-1.0.23-vc25.apk) |
+| 26 | 1.0.24 | 74203 | [apk/yunshen-1.0.24-vc26.apk](apk/yunshen-1.0.24-vc26.apk) |
+| 27 | 1.0.25 | 74203 | [apk/yunshen-1.0.25-vc27.apk](apk/yunshen-1.0.25-vc27.apk) |
