@@ -23,6 +23,7 @@
 | 12 | 1.0.10 | 66011 | [apk/yunshen-1.0.10-vc12.apk](apk/yunshen-1.0.10-vc12.apk) |
 | 13 | 1.0.11 | 66011 | [apk/yunshen-1.0.11-vc13.apk](apk/yunshen-1.0.11-vc13.apk) |
 | 14 | 1.0.12 | 66011 | [apk/yunshen-1.0.12-vc14.apk](apk/yunshen-1.0.12-vc14.apk) |
+| 15 | 1.0.13 | 66011 | [apk/yunshen-1.0.13-vc15.apk](apk/yunshen-1.0.13-vc15.apk) |
 
 > 缺少 versionCode 7：当时版本号直接由 6 跳到 8，属历史跳号，无缺失安装包。
 
@@ -35,6 +36,7 @@
 - **1.0.10**：Shizuku 静默安装真正可用（先 cp 到 /data/local/tmp 再 pm install，绕开 /Android/data 读取限制）；新增「允许安装未知应用」引导；安装取消不再卡在「安装中」
 - **1.0.11**：HapRunner 详情页新增「内置应用：黑马云音乐」区块（包名、版本号、约 86 MB、导入方式）
 - **1.0.12**：断点续传与失败重试、清单本地缓存、装完清缓存包、列表可直接「打开」、详情页 SHA-256 与下载源
+- **1.0.13**：下载/安装流水线化，并发 4，下完即装，不再等最慢的包
 
 ## Releases
 
@@ -44,7 +46,7 @@
 单包直链（以最新版为例）：
 
 ```
-https://github.com/180lisilence/yunshen-ota/raw/main/apk/yunshen-1.0.12-vc14.apk
+https://github.com/180lisilence/yunshen-ota/raw/main/apk/yunshen-1.0.13-vc15.apk
 ```
 
 服务器分发（应用内清单源）：
