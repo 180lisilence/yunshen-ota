@@ -32,6 +32,9 @@
 - **1.0.9**：底部导航 4 tab（首页/更新/已装/我的）+「我的」页统计；补齐 aidl/shared 依赖，修复开启 Shizuku 后闪退
 - **1.0.10**：Shizuku 静默安装真正可用（先 cp 到 /data/local/tmp 再 pm install，绕开 /Android/data 读取限制）；新增「允许安装未知应用」引导；安装取消不再卡在「安装中」
 
+## Releases
+
+每个版本都有独立Release，资产即对应安装包：<https://github.com/180lisilence/yunshen-ota/releases>
 ## 下载方式
 
 单包直链（以最新版为例）：
