@@ -80,3 +80,4 @@ http://206.187.214.190:8000/updater/manifest.json
 | 30 | 1.0.28 | 94683 | [apk/yunshen-1.0.28-vc30.apk](apk/yunshen-1.0.28-vc30.apk) |
 | 31 | 1.0.29 | 98779 | [apk/yunshen-1.0.29-vc31.apk](apk/yunshen-1.0.29-vc31.apk) |
 | 32 | 1.0.30 | 102875 | [apk/yunshen-1.0.30-vc32.apk](apk/yunshen-1.0.30-vc32.apk) |
+| 33 | 1.0.31 | 106971 | [apk/yunshen-1.0.31-vc33.apk](apk/yunshen-1.0.31-vc33.apk) |
