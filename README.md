@@ -1,2 +1,52 @@
-# yunshen-ota
-云深不知处（com.updater.app）Android APK 全版本发布通道：统一更新器 / 应用商城，保留 1.0.0 起所有历史安装包
+# 云深不知处 · 全版本安装包
+
+自建安卓应用市场「云深不知处」（包名 `com.updater.app`）的历史安装包归档，按 `versionCode` 升序排列，可直接用于回滚或对比测试。
+
+- 应用定位：统一分发 / 一键检测 / 一键更新，支持并行下载与 Shizuku 静默安装
+- 签名证书 SHA-256：`77acfa496c3022f74d5f526d32075bb251185c021875cbc1fe34460df94f6723`（同证书，可覆盖安装）
+- minSdk 24 / targetSdk 35
+
+## 版本列表
+
+| versionCode | versionName | 大小 (B) | 文件 |
+| --- | --- | --- | --- |
+| 1 | 1.0.0 | 29147 | [apk/yunshen-1.0.0-vc1.apk](apk/yunshen-1.0.0-vc1.apk) |
+| 2 | 1.0.1 | 29147 | [apk/yunshen-1.0.1-vc2.apk](apk/yunshen-1.0.1-vc2.apk) |
+| 3 | 1.0.2 | 33243 | [apk/yunshen-1.0.2-vc3.apk](apk/yunshen-1.0.2-vc3.apk) |
+| 4 | 1.0.3 | 33243 | [apk/yunshen-1.0.3-vc4.apk](apk/yunshen-1.0.3-vc4.apk) |
+| 5 | 1.0.4 | 33243 | [apk/yunshen-1.0.4-vc5.apk](apk/yunshen-1.0.4-vc5.apk) |
+| 6 | 1.0.5 | 33243 | [apk/yunshen-1.0.5-vc6.apk](apk/yunshen-1.0.5-vc6.apk) |
+| 8 | 1.0.6 | 53723 | [apk/yunshen-1.0.6-vc8.apk](apk/yunshen-1.0.6-vc8.apk) |
+| 9 | 1.0.7 | 53723 | [apk/yunshen-1.0.7-vc9.apk](apk/yunshen-1.0.7-vc9.apk) |
+| 10 | 1.0.8 | 57819 | [apk/yunshen-1.0.8-vc10.apk](apk/yunshen-1.0.8-vc10.apk) |
+| 11 | 1.0.9 | 61915 | [apk/yunshen-1.0.9-vc11.apk](apk/yunshen-1.0.9-vc11.apk) |
+| 12 | 1.0.10 | 66011 | [apk/yunshen-1.0.10-vc12.apk](apk/yunshen-1.0.10-vc12.apk) |
+
+> 缺少 versionCode 7：当时版本号直接由 6 跳到 8，属历史跳号，无缺失安装包。
+
+## 主要版本变化
+
+- **1.0.0–1.0.2**：最小可用更新器，单线程下载，深色简洁界面
+- **1.0.3–1.0.5**：清单多源探测、图标与详情页
+- **1.0.6–1.0.8**：浅色 vivo 商店风改版；此区间存在底部导航挤压、Shizuku AIDL 缺类问题
+- **1.0.9**：底部导航 4 tab（首页/更新/已装/我的）+「我的」页统计；补齐 aidl/shared 依赖，修复开启 Shizuku 后闪退
+- **1.0.10**：Shizuku 静默安装真正可用（先 cp 到 /data/local/tmp 再 pm install，绕开 /Android/data 读取限制）；新增「允许安装未知应用」引导；安装取消不再卡在「安装中」
+
+## 下载方式
+
+单包直链（以最新版为例）：
+
+```
+https://github.com/180lisilence/yunshen-ota/raw/main/apk/yunshen-1.0.10-vc12.apk
+```
+
+服务器分发（应用内清单源）：
+
+```
+http://206.187.214.190:8000/updater/manifest.json
+```
+
+## 说明
+
+- 安装包均为当时构建产物原样归档，未重新签名。
+- `versions.json` 为机器可读的版本索引（版本号、versionCode、文件大小、文件名）。
