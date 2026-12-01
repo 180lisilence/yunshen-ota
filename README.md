@@ -86,3 +86,4 @@ http://206.187.214.190:8000/updater/manifest.json
 | 36 | 1.0.34 | 106971 | [apk/yunshen-1.0.34-vc36.apk](apk/yunshen-1.0.34-vc36.apk) |
 | 37 | 1.0.35 | 111067 | [apk/yunshen-1.0.35-vc37.apk](apk/yunshen-1.0.35-vc37.apk) |
 | 38 | 1.0.36 | 111067 | [apk/yunshen-1.0.36-vc38.apk](apk/yunshen-1.0.36-vc38.apk) |
+| 39 | 1.0.37 | 115163 | [apk/yunshen-1.0.37-vc39.apk](apk/yunshen-1.0.37-vc39.apk) |
