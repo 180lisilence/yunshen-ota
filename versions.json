@@ -88,5 +88,23 @@
     "Name": "1.0.14",
     "Size": 66011,
     "File": "yunshen-1.0.14-vc16.apk"
+  },
+  {
+    "Code": 17,
+    "Name": "1.0.15",
+    "Size": 74203,
+    "File": "yunshen-1.0.15-vc17.apk"
+  },
+  {
+    "Code": 18,
+    "Name": "1.0.16",
+    "Size": 74203,
+    "File": "yunshen-1.0.16-vc18.apk"
+  },
+  {
+    "Code": 19,
+    "Name": "1.0.17",
+    "Size": 74203,
+    "File": "yunshen-1.0.17-vc19.apk"
   }
 ]
