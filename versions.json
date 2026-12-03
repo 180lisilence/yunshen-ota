@@ -310,5 +310,11 @@
     "Name": "2.0.2",
     "Size": 135643,
     "File": "yunshen-2.0.2-vc54.apk"
+  },
+  {
+    "Code": 55,
+    "Name": "2.0.3",
+    "Size": 143835,
+    "File": "yunshen-2.0.3-vc55.apk"
   }
 ]
