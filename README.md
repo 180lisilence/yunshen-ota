@@ -102,3 +102,4 @@ http://206.187.214.190:8000/updater/manifest.json
 | 53 | 2.0.1 | 135643 | [apk/yunshen-2.0.1-vc53.apk](apk/yunshen-2.0.1-vc53.apk) |
 | 54 | 2.0.2 | 135643 | [apk/yunshen-2.0.2-vc54.apk](apk/yunshen-2.0.2-vc54.apk) |
 | 55 | 2.0.3 | 143835 | [apk/yunshen-2.0.3-vc55.apk](apk/yunshen-2.0.3-vc55.apk) |
+| 56 | 2.1.0 | 143835 | [apk/yunshen-2.1.0-vc56.apk](apk/yunshen-2.1.0-vc56.apk) |
