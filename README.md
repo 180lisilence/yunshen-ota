@@ -152,3 +152,4 @@ http://206.187.214.190:8000/updater/manifest.json
 | 105 | 2.2.47 | 176603 | [apk/yunshen-2.2.47-vc105.apk](apk/yunshen-2.2.47-vc105.apk) |
 | 106 | 2.2.48 | 180699 | [apk/yunshen-2.2.48-vc106.apk](apk/yunshen-2.2.48-vc106.apk) |
 | 107 | 2.2.49 | 180699 | [apk/yunshen-2.2.49-vc107.apk](apk/yunshen-2.2.49-vc107.apk) |
+| 108 | 2.2.50 | 180699 | [apk/yunshen-2.2.50-vc108.apk](apk/yunshen-2.2.50-vc108.apk) |
